@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jurassic World Dinosaurs</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #edf2f4;
+
+            /* Jurassic World logo background */
+            background-image: url("images/logo.png");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: 500px;
+            background-attachment: fixed;
+        }
+
+        /* Transparent overlay for readability */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(237, 242, 244, 0.92);
+            z-index: -1;
+        }
+
+        header {
+            background-color: #1b2631;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .about {
+            background-color: white;
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+        .about h2 {
+            color: #145a32;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+        }
+
+        .dino-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .dino-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .dino-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .dino-info {
+            padding: 15px;
+        }
+
+        .dino-info h2 {
+            margin-top: 0;
+            color: #145a32;
+        }
+
+        footer {
+            background-color: #1b2631;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Jurassic World</h1>
+    <p>Dinosaurs, Science, and Adventure</p>
+</header>
+
+<div class="about">
+    <h2>About Jurassic World</h2>
+    <p>
+        Jurassic World is a fictional dinosaur theme park located on Isla Nublar.
+        Scientists use advanced genetic engineering to bring dinosaurs back to life.
+    </p>
+    <p>
+        While the park amazes visitors, the creation of hybrid dinosaurs leads to
+        dangerous consequences, showing the risks of controlling nature.
+    </p>
+</div>
+
+<div class="container">
+
+    <div class="dino-card">
+        <img src="images/trex.jpg">
+        <div class="dino-info">
+            <h2>Tyrannosaurus Rex</h2>
+            <p><b>Diet:</b> Carnivore</p>
+            <p><b>Role:</b> Apex predator</p>
+        </div>
+    </div>
+
+    <div class="dino-card">
+        <img src="images/velociraptor.jpg">
+        <div class="dino-info">
+            <h2>Velociraptor</h2>
+            <p><b>Trait:</b> Highly intelligent</p>
+            <p><b>Behavior:</b> Pack hunter</p>
+        </div>
+    </div>
+
+    <div class="dino-card">
+        <img src="images/indominus.jpg">
+        <div class="dino-info">
+            <h2>Indominus Rex</h2>
+            <p><b>Type:</b> Hybrid</p>
+            <p><b>Ability:</b> Camouflage</p>
+        </div>
+    </div>
+
+    <div class="dino-card">
+        <img src="images/mosasaurus.jpg">
+        <div class="dino-info">
+            <h2>Mosasaurus</h2>
+            <p><b>Habitat:</b> Water</p>
+            <p><b>Role:</b> Lagoon predator</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Jurassic World – School Project</p>
+</footer>
+
+</body>
+</html>
